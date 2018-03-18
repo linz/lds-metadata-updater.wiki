@@ -13,14 +13,16 @@ CC-BY-3.0
 CC By 3.0
 
 ## Replacement text 
-There are a number of variants in the formatting and approach in the references to CC licences. While changing to CC BY 4.0, we will take the opportunity to standardise these references.
+There are a number of variants in the formatting and approach in the references to CC licences. While changing to CC BY 4.0, we will take the opportunity to standardise the text.
 
 xxxxx
 
 
 
 ## Exclusions
-* Landcare/topo?? DoC/Crown prop???
+* Landcare/topo?? DoC/Crown prop??? - Bill has contacted Doug and Gerard re these references
 * Documents - these will be updated manually
+* Sets - these will be updated manually
+* Datasets licensed under an alternative license (i.e. Personal Data or Pending Approval license) - make no change
 * Where no license information is recorded in the metadata file - make no change
 
